@@ -39,7 +39,11 @@ for mi = 1:length(monks)
     mData = mData(sortIdx, :);
 
     n_sess    = height(mData);
-    maxTrials = max(mData.nTrials);
+    if strcmp(mode, 'lt40')
+        maxTrials = 40;
+    else
+        maxTrials = max(mData.nTrials);
+    end
 
     probMat = NaN(n_sess, maxTrials);
     for ri = 1:n_sess
@@ -69,7 +73,12 @@ for mi = 1:length(monks)
 
     xlabel('Trial', 'FontSize', fontSizeFig);
     title("Subject " + monks(mi), 'FontSize', fontSizeFig);
-    xticks(0:50:maxTrials); xlim([0 maxTrials]);
+    if strcmp(mode, 'lt40')
+        xticks(0:10:maxTrials);
+    else
+        xticks(0:50:maxTrials);
+    end
+    xlim([0 maxTrials]);
     yticks(2:2:n_sess);
     box off;
 
