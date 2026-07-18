@@ -10,7 +10,7 @@
 %   ResultsAll/rankSumStats_sessionsLessThan40.mat
 %   figuresDir/*.pdf and *.png (4 figures total)
 %
-% PIPELINE DAG: See pipeline_dag.png
+% PIPELINE DAG: See README.md
 
 % -------------------------------------------------------------------------
 % USER CONFIGURATION — edit these three lines

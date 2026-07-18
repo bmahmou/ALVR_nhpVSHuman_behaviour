@@ -52,7 +52,7 @@ for mi = 1:length(monks)
     ih           = imagesc(1:maxTrials, 1:n_sess, probMat);
     ih.AlphaData = ~isnan(probMat);
     colormap(ax_h, jet);
-    clim([0.4 1]);
+    caxis([0.4 1]);
 
     hold on;
     xline(40, '-w', 'LineWidth', 3);
@@ -83,5 +83,5 @@ cb.Layout.Tile    = 'east';
 cb.Label.String   = 'Probability of a correct response';
 cb.FontSize       = fontSizeFig;
 cb.Label.FontSize = fontSizeFig;
-clim([0.4 1]);
+caxis([0.4 1]);
 end

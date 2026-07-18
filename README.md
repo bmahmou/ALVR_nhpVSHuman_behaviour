@@ -62,10 +62,10 @@ ResultsAll/*.mat  +  humanDataFile
 | `ResultsAll/learningCurveResults_allSess.mat` | Smith EM learning curves |
 | `ResultsAll/rankSumStats_allsessions.mat` | Stats: all learned sessions |
 | `ResultsAll/rankSumStats_sessionsLessThan40.mat` | Stats: sessions with learning trial ≤ 40 |
-| `figuresDir/Block_2_heatmap_all.pdf/.png` | Heatmap, all sessions |
-| `figuresDir/Block_2_heatmap_lt40.pdf/.png` | Heatmap, sessions ≤ 40 |
-| `figuresDir/Learning_trial_monkey_vs_human_allsessions.pdf/.png` | Boxplot, all sessions |
-| `figuresDir/Learning_trial_monkey_vs_human_sessionsLessThan40.pdf/.png` | Boxplot, ≤ 40 |
+| `figuresDir/block2_heatmap_all.pdf/.png` | Heatmap, all sessions |
+| `figuresDir/block2_heatmap_lt40.pdf/.png` | Heatmap, sessions ≤ 40 |
+| `figuresDir/nhp_vs_human_allsessions.pdf/.png` | Boxplot, all sessions |
+| `figuresDir/nhp_vs_human_sessionsLessThan40.pdf/.png` | Boxplot, ≤ 40 |
 
 ## Inclusion Criteria
 
